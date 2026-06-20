@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Dino Web3 Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.2/dist/ethers.umd.min.js"></script>
+  </head>
+  <body>
+    <h2>🦖 Dino Web3 Game</h2>
+
+    <button id="connectBtn" onclick="connectWallet()">
+      Connect Wallet
+    </button>
+
+    <button id="startBtn" onclick="startGame()" disabled>
+      Start Game
+    </button>
+
+    <button id="claimBtn" onclick="claimRewards()">
+      Claim Rewards
+    </button>
+
+    <button id="buyShieldCoinsBtn" onclick="buyShield(true)">
+      Buy Shield (50 Coins)
+    </button>
+
+    <button id="buyShieldGemsBtn" onclick="buyShield(false)">
+      Buy Shield (5 Gems)
+    </button>
+
+    <p id="wallet">Wallet Not Connected</p>
+
+    <div id="stats">
+      Coins:
+      <span id="coins">0</span>
+      |
+      Gems:
+      <span id="gems">0</span>
+      |
+      Shields:
+      <span id="shields">0</span>
+      |
+      Score:
+      <span id="score">0</span>
+    </div>
+
+    <canvas id="game" width="1000" height="350"></canvas>
+
+    <div id="status">
+      Connect wallet to begin
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
